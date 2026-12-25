@@ -109,7 +109,7 @@ body{
 .main{
     width: 100%;
     height: 100vh;/*vh = view height*/
-    background-image: url(../car/car5.jpg);
+    background-image: url(car/car5.jpg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
